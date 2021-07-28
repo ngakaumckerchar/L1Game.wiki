@@ -9,11 +9,17 @@ hitting an asteroid
 
 what controlls
 
-WASD
+W = up
+A = left
+S = down
+D = right
 
 list functyion needed
 
 *behaviour in the function
+Mainloop
+Playermove
+Objectmove
 
 
 list vars / consts needed
