@@ -9,10 +9,7 @@ hitting an asteroid
 
 what controlls
 
-W = up
-A = left
-S = down
-D = right
+arrow keys
 
 list functyion needed
 
