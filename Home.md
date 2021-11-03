@@ -5,7 +5,7 @@ Asteroid
 How to win/lose
 
 no way to win 
-hitting an asteroid
+hitting an Enemy
 
 what controlls
 
@@ -16,18 +16,22 @@ list functyion needed
 *behaviour in the function
 
 Mainloop
+
+
 Playermove
-Objectmove
+
+
+EnemyMove
 
 
 list vars / consts needed
 P=player
-A=asteroid
+E=enemy
 *PYpos
 *PXpos
 *Pspeed
 *Psize
-*Asize
-*Aspeed
-*AYpos
-*AXpos
+*Esize
+*Espeed
+*EYpos
+*EXpos
