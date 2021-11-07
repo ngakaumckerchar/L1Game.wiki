@@ -1,6 +1,6 @@
 What is the game
 
-Asteroid
+Asteroidish
 
 How to win/lose
 
@@ -14,24 +14,44 @@ arrow keys
 list functyion needed
 
 *behaviour in the function
-
+EnemyMove
+drawEnemy
+colorRect
+colorText
+keyPressed
+keyReleased
+PMove
+makeEnemy
 Mainloop
 
-
-Playermove
-
-
-EnemyMove
-
-
 list vars / consts needed
-P=player
-E=enemy
-*PYpos
-*PXpos
-*Pspeed
-*Psize
-*Esize
-*Espeed
-*EYpos
-*EXpos
+width
+height
+
+playerXpos
+playerYpos
+playerXspeed
+playerYspeed
+PLAYER_SIZE
+
+eXpos
+eYpos
+eXspeed
+eYspeed
+ENEMY_SIZE
+enemies
+
+
+RIGHT_KEY
+LEFT_KEY
+DOWN_KEY
+UP_KEY
+rightKeyPreased
+leftKeyPreased
+downKeyPreased
+upKeyPreased
+
+starting
+playing
+score
+gameRun
