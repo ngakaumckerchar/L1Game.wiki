@@ -1,6 +1,6 @@
 **What is the game**
 
-Asteroidish
+Asteroidish (in the cense of dodging stuff)
 
 **How to win/lose**
 
