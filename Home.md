@@ -1,18 +1,18 @@
-What is the game
+**What is the game**
 
 Asteroidish
 
-How to win/lose
+**How to win/lose**
 
 no way to win 
 
 hitting an Enemy
 
-what controlls
+**What Controlls**
 
 arrow keys
 
-list functyion needed
+**List Function Needed**
 
 *behaviour in the function
 EnemyMove
@@ -25,7 +25,7 @@ PMove
 makeEnemy
 Mainloop
 
-list vars / consts needed
+**List Vars / Consts Needed**
 width
 height
 
