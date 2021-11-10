@@ -5,6 +5,7 @@ Asteroidish
 How to win/lose
 
 no way to win 
+
 hitting an Enemy
 
 what controlls
