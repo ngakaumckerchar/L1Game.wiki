@@ -15,15 +15,24 @@ arrow keys
 **List Function Needed**
 
 *behaviour in the function
+
 EnemyMove
+
 drawEnemy
+
 colorRect
+
 colorText
 keyPressed
+
 keyReleased
+
 PMove
+
 makeEnemy
+
 Mainloop
+
 
 **List Vars / Consts Needed**
 width
