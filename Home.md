@@ -67,6 +67,13 @@ playing
 score
 gameRun
 
+
+
+end
+
+
+
+
 List of variables you will need (copy paste from your code but simplify = no numbers written in) 
 
  
