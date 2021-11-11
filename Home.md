@@ -92,3 +92,5 @@ starting
 playing
 score
 gameRun
+
+enemies array
